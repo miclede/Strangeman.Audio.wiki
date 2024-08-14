@@ -38,4 +38,4 @@ namespace AudioHelper.Core
 - [AudioHelperConfiguration Class Documentation](https://github.com/miclede/Strangeman.AudioHelper/wiki/AudioHelperConfiguration)
 - [AudioManager Class Documentation](https://github.com/miclede/Strangeman.AudioHelper/wiki/AudioManager)
 - [Unity Manual: RuntimeInitializeOnLoadMethod Attribute](https://docs.unity3d.com/ScriptReference/RuntimeInitializeOnLoadMethodAttribute.html)
-- [Unity Manual: DontDestroyOnLoad](https://docs.unity3d.com/Manual/script-DontDestroyOnLoad.html)
+- [Unity Manual: DontDestroyOnLoad](https://docs.unity3d.com/ScriptReference/Object.DontDestroyOnLoad.html)
