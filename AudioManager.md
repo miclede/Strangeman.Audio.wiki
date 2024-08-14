@@ -73,7 +73,7 @@ namespace AudioHelper.Core
 
 ## See Also
 
-- [AudioHelperConfiguration Class Documentation](#)
-- [AudioEmitter Class Documentation](#)
+- [AudioHelperConfiguration Class Documentation](https://github.com/miclede/Strangeman.AudioHelper/wiki/AudioHelperConfiguration)
+- [AudioEmitter Class Documentation](https://github.com/miclede/Strangeman.AudioHelper/wiki/AudioEmitter)
 - [Unity Manual: SceneManager](https://docs.unity3d.com/ScriptReference/SceneManagement.SceneManager.html)
 - [Unity Manual: Object Pooling](https://docs.unity3d.com/Manual/script-ObjectPooling.html)
