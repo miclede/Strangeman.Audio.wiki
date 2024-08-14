@@ -1,8 +1,15 @@
 # AudioBuilder Class Documentation
 
-## Overview
-
 The `AudioBuilder` class provides a fluent interface for constructing and playing audio using specified configurations. It interacts with the `AudioManager` to manage audio playback, allowing for detailed control over positioning, delay, repetition, and more.
+
+## Classs Definition
+```csharp
+namespace AudioHelper.Core
+{
+    public class AudioBuilder
+    { ... }
+}
+```
 
 ## Table of Contents
 
