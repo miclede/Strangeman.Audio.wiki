@@ -88,7 +88,7 @@ namespace AudioHelper.Core
 
 ## See Also
 
-- [AudioEmitter Class Documentation](#)
-- [AudioManager Class Documentation](#)
-- [AudioHelperConfiguration Class Documentation](#)
+- [AudioEmitter Class Documentation](https://github.com/miclede/Strangeman.AudioHelper/wiki/AudioEmitter)
+- [AudioManager Class Documentation](https://github.com/miclede/Strangeman.AudioHelper/wiki/AudioManager)
+- [AudioHelperConfiguration Class Documentation](https://github.com/miclede/Strangeman.AudioHelper/wiki/AudioHelperConfiguration)
 - [Unity Manual: Audio](https://docs.unity3d.com/Manual/Audio.html)
