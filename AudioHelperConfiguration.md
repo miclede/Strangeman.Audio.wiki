@@ -93,5 +93,5 @@ namespace AudioHelper.Core
 
 - [AudioManager Class Documentation](https://github.com/miclede/Strangeman.AudioHelper/wiki/AudioManager)
 - [AudioEmitter Class Documentation](https://github.com/miclede/Strangeman.AudioHelper/wiki/AudioEmitter)
-- [Unity Manual: ScriptableObject](https://docs.unity3d.com/Manual/scriptableobjects.html)
+- [Unity Manual: ScriptableObject](https://docs.unity3d.com/Manual/class-ScriptableObject.html)
 - [ServiceLocator Documentation](https://github.com/miclede/Strangeman.Utils/wiki/ServiceLocator)
